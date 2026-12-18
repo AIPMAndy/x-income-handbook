@@ -169,7 +169,7 @@ python3 scripts/check.py
 
 ### 这份指南收费吗？作者是谁？
 
-教程免费开源（MIT）。作者是 AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。
+教程免费开源（MIT）。作者是 AI酋长Andy（AI Chief Andy，GitHub/X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。
 
 ## 说明
 
@@ -184,7 +184,7 @@ are not sublicensed under this license.
 
 **X (Twitter) 赚钱实战指南：26 章教程、7 条变现路径、24 套模板，覆盖内容增长、真实成交与创作者规则。**
 
-- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 作者：AI酋长Andy（AI Chief Andy，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 - 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/x-income-handbook/) · [GitHub 仓库](https://github.com/AIPMAndy/x-income-handbook)
 - 联系：微信 `AIPMAndy`（备注「x-income-handbook」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
 - 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
@@ -205,11 +205,11 @@ are not sublicensed under this license.
 
 ## 作者 / About the author
 
-**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
+**AI酋长Andy（AI Chief Andy，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
 
 微信 `AIPMAndy`（备注「X 赚钱攻略」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
-*AI Chief Andy (Andy Liu, @AIPMAndy on GitHub and X) is co-founder of 流量 AI and founder of 星觉 AI at 星觉科技 in Beijing.*
+*AI Chief Andy (@AIPMAndy on GitHub and X) is co-founder of 流量 AI and founder of 星觉 AI at 星觉科技 in Beijing.*
 
 ### Andy 的其他免费指南
 

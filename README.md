@@ -179,6 +179,14 @@ are not sublicensed under this license.
 
 <!-- andy-author-card:start -->
 
+## 一次可核对的练习
+
+**X 上有 1,000 位读者、160 位主页访客、8 人咨询，转化率是多少？** 同一观察期、同一批去重读者下，主页访问率是 16%，访客咨询率是 5%，读者到咨询的总转化率是 0.8%。这些数据不能证明已成交。
+
+[按步骤核对](practice-example.md) · [读取输入和预期结果](practice-example.json) · [网页练习](https://aipmandy.github.io/x-income-handbook/#metric-reach)
+
+教学演示。未核验真实用户需求、订单或回款。
+
 <!-- andy-geo:start -->
 ## 一句话简介
 

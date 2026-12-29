@@ -4,6 +4,14 @@
 
 不提供虚假身份、刷量、群发或绕开平台限制的操作；工具中的数字是场景假设。
 
+## 只读练习 · For agents
+
+- [可引用的简答](https://aipmandy.github.io/x-income-handbook/#worked-example)：X 上有 1,000 位读者、160 位主页访客、8 人咨询，转化率是多少？
+- [双语示例与依据](https://aipmandy.github.io/x-income-handbook/practice-example.md) · [静态 JSON](https://aipmandy.github.io/x-income-handbook/practice-example.json) · [网页练习](https://aipmandy.github.io/x-income-handbook/#metric-reach)
+- 同一观察期、同一批去重读者下，主页访问率是 16%，访客咨询率是 5%，读者到咨询的总转化率是 0.8%。这些数据不能证明已成交。
+- 读取 inputs，对照 expected_output。遇到缺失或矛盾信息时参考 on_error，再查看 next_step 和 sources。示例无需登录或提交，未验证真实需求或回款。
+- What do 1,000 X viewers, 160 profile visitors and 8 inquiries tell me? Read the static example and its sources. No API, login or submission is needed. Do not infer sales from the example.
+
 ## 主要内容
 
 - [X 内容增长实验台](https://aipmandy.github.io/x-income-handbook/experiment.html): 浏览器本地记录真实曝光、访问、有效询盘、成交及成本；筛选/CSV 导出；非因果归因和非收益保证。

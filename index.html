@@ -125,5 +125,25 @@
   <dialog id="chapterDialog" class="chapter-dialog"><div class="dialog-shell"><button type="button" id="closeDialog" class="dialog-close" aria-label="关闭章节">×</button><div id="dialogBody"></div><div class="dialog-footer"><button type="button" id="prevChapter" class="btn btn-ghost tiny">← 上一章</button><button type="button" id="copyChapter" class="btn btn-ghost tiny">复制链接 ⧉</button><button type="button" id="nextChapter" class="btn btn-primary tiny">下一章 →</button></div></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="data/content.js"></script><script src="data/templates.js"></script><script src="assets/app.js" defer></script>
+<script data-aw="pv-v1">
+(() => {
+ if (location.origin!=='https://aipmandy.github.io' || top!==self || window.__awVisible || navigator.doNotTrack==='1' || navigator.globalPrivacyControl || navigator.webdriver) return;
+ const path='/x-income-handbook/';
+ if (path==='/' ? !['/','/index.html'].includes(location.pathname) : !location.pathname.startsWith(path)) return;
+ window.__awVisible=true;
+ let sent=false;
+ function show(){
+  if(sent || document.visibilityState!=='visible' || document.prerendering)return;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+   if(sent || document.visibilityState!=='visible' || document.prerendering)return;
+   sent=true;
+   document.removeEventListener('visibilitychange',show);
+   fetch('https://metaver.vip/api/analytics/collect',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({type:'PAGE_VIEW',path,target:'pages:visible-v1'})}).catch(()=>{});
+  }));
+ }
+ document.addEventListener('visibilitychange',show);
+ show();
+})();
+</script>
 </body>
 </html>
